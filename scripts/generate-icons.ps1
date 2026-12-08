@@ -18,13 +18,12 @@ function Resize-Image {
     Write-Host "Created $outputPath ($w x $h)"
 }
 
-$source = (Resolve-Path "Glossy Pastel W App Icon.png").Path
+$source = (Resolve-Path "design\source-icons\Glossy Pastel W App Icon.png").Path
 
 # 1. Copy full-res images
 Copy-Item -Path $source -Destination "public\app-logo.png" -Force
 Copy-Item -Path $source -Destination "public\avatarandlogo.png" -Force
-Copy-Item -Path $source -Destination "avatarandlogo.png" -Force
-Copy-Item -Path $source -Destination "Icon WEB APP\Glossy Pastel W App Icon.png" -Force
+Copy-Item -Path $source -Destination "design\source-icons\web-app\Glossy Pastel W App Icon.png" -Force
 Copy-Item -Path $source -Destination "public\Glossy Pastel W App Icon.png" -Force
 
 # 2. Resize into standard web & PWA resolutions
